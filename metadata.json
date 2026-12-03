@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS – Your AI Career Operating System",
+  "description": "An AI-powered career operating system helping college and engineering students turn career confusion into clarity across discovery, roadmaps, learning, portfolios, opportunities, professional identity, internships, and AI coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
